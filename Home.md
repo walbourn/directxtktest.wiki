@@ -2,7 +2,8 @@ This is a repository for the test suite for DirectX Tool Kit on [CodePlex](http:
 
 # Setup
 
-* Clone the DirectXTK project to a directory `mypath\DirectXTK`
+* `cd mypath`
+* `git clone https://github.com/Microsoft/DirectXTK.git`
 * `cd mypath\DirectXTK`
 * `git clone https://github.com/walbourn/directxtktest.git Tests`
 
