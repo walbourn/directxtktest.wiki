@@ -9,11 +9,7 @@ This is a repository for the test suite for DirectX Tool Kit on [GitHub](https:/
 
 # Coverage
 
-## DirectXTK_Tests_Desktop_2010
-
-This covers using the basic library with VS 2010 and the Windows 8.1 SDK. It does not include any _DirectXTK for Audio_ tests.
-
-## DirectXTK_Tests_Desktop_2012, DirectXTK_Tests_Desktop_2013, DirectXTK_Tests_Desktop_2015
+## DirectXTK_Tests_Desktop_2013, DirectXTK_Tests_Desktop_2015
 
 These cover the entire library including _DirectXTK for Audio_ using XAudio 2.8.
 
