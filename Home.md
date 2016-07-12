@@ -11,7 +11,7 @@ This is a repository for the test suite for _DirectX Tool Kit for DirectX 11_ on
 
 ## DirectXTK_Tests_Desktop_2013, DirectXTK_Tests_Desktop_2015
 
-These cover the entire library including _DirectXTK for Audio_ using XAudio 2.8.
+These cover the entire library for Windows desktop (aka Windows classic) including _DirectXTK for Audio_ using XAudio 2.8.
 
 ## DirectXTK_Tests_Desktop_2010_DXSDK, DirectXTK_Tests_Desktop_2012_DXSDK, DirectXTK_Tests_Desktop_2013_DXSDK, DirectXTK_Tests_Desktop_2015_DXSDK
 
