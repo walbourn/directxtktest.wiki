@@ -19,7 +19,7 @@ These cover just _DirectXTK for Audio_ using XAudio 2.7 for down-level support o
 
 ## DirectXTK_Tests_Desktop_2015_Win10
 
-This covers the GamePad component which uses the Windows 10 ``Windows.Gaming.Input`` WinRT API, as well as _DirectXTK for Audio_ using XAudio 2.9.
+This covers the GamePad component which uses the Windows 10 ``Windows.Gaming.Input`` WinRT API, as well as _DirectXTK for Audio_ using XAudio 2.9 for Windows desktop (aka Windows classic).
 
 ## DirectXTK_Tests_Windows10
 
