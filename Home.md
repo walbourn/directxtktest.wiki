@@ -23,7 +23,7 @@ This covers the GamePad component which uses the Windows 10 ``Windows.Gaming.Inp
 
 ## DirectXTK_Tests_Windows10
 
-This covers Keyboard and Mouse when using the WinRT APIs for Universal Windows Platform (UWP) apps.
+This covers GamePad, Keyboard, and Mouse when using the WinRT APIs for Universal Windows Platform (UWP) apps.
 
 ## Xbox One
 This repo does not contain the Xbox One XDK versions of the _DirectX Tool Kit_ tests.
