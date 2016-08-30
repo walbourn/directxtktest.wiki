@@ -26,4 +26,4 @@ This covers the GamePad component which uses the Windows 10 ``Windows.Gaming.Inp
 This covers GamePad, Keyboard, and Mouse when using the WinRT APIs as well as graphics components for Universal Windows Platform (UWP) apps.
 
 ## Xbox One
-This repo does not contain the Xbox One XDK versions of the _DirectX Tool Kit_ tests.
+This repo does contains the Xbox One XDK test artifacts, but building them requires access to the Xbox One XDK. See the [wiki](https://github.com/Microsoft/DirectXTK/wiki/DirectXTK#xbox-one-xdk) for details on building the required shaders.
