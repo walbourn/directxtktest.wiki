@@ -27,3 +27,11 @@ This covers GamePad, Keyboard, and Mouse when using the WinRT APIs as well as gr
 
 ## Xbox One
 This repo does contains the Xbox One XDK test artifacts, but building them requires access to the [Xbox One XDK](https://developer.xboxlive.com/). See the [wiki](https://github.com/Microsoft/DirectXTK/wiki/DirectXTK#xbox-one-xdk) for details on building the required shaders.
+
+# Command line options
+
+The PC versions of the test support the following command-line switches:
+
+* ``-forcewarp`` Forces the use of the WARP software device. Normally this only gets used as a fallback if no hardware is found.
+
+* ``-adapter:n`` Forces the use of a particular adapter at index ``n`` (0-based). If the adapter index is invalid, you'll end up with WARP.
