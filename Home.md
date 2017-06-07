@@ -6,6 +6,7 @@ This is a repository for the test suite for _DirectX Tool Kit for DirectX 11_ on
 * `git clone https://github.com/Microsoft/DirectXTK.git`
 * `cd DirectXTK`
 * `git clone https://github.com/walbourn/directxtktest.git Tests`
+* `git clone https://github.com/Microsoft/DirectXTK.wiki.git wiki`
 
 # Coverage
 
