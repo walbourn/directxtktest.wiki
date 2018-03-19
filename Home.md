@@ -29,6 +29,8 @@ This covers GamePad, Keyboard, and Mouse when using the WinRT APIs as well as gr
 ## Xbox One
 This repo does contains the Xbox One XDK test artifacts, but building them requires access to the [Xbox One XDK](https://developer.xboxlive.com/). See the [wiki](https://github.com/Microsoft/DirectXTK/wiki/DirectXTK#xbox-one-xdk) for details on building the required shaders.
 
+They are built using individual ``x_XboxOneXDK_2015.sln`` / ``x_XboxOneXDK_2017.sln`` files. Note also that the 2015 and 2017 versions use the same intermediate file folders so you should only build one set or the other.
+
 # Command line options
 
 The PC versions of the test support the following command-line switches:
