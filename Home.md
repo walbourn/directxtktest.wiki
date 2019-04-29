@@ -10,15 +10,15 @@ This is a repository for the test suite for _DirectX Tool Kit for DirectX 11_ on
 
 # Coverage
 
-## DirectXTK_Tests_Desktop_2013, DirectXTK_Tests_Desktop_2015, DirectXTK_Tests_Desktop_2017
+## DirectXTK_Tests_Desktop_2015, DirectXTK_Tests_Desktop_2017, DirectXTK_Tests_Desktop_2019
 
 These cover the entire library for Windows desktop (aka Windows classic) including _DirectXTK for Audio_ using XAudio 2.8.
 
-## DirectXTK_Tests_Desktop_2013_DXSDK, DirectXTK_Tests_Desktop_2015_DXSDK, DirectXTK_Tests_Desktop_2017_DXSDK
+## DirectXTK_Tests_Desktop_2015_DXSDK, DirectXTK_Tests_Desktop_2017_DXSDK
 
 These cover just _DirectXTK for Audio_ using XAudio 2.7 for down-level support on Windows 7 which requires the legacy DirectX SDK to build, and the legacy DXSETUP to deploy the required DLL.
 
-## DirectXTK_Tests_Desktop_2015_Win10, DirectXTK_Tests_Desktop_2017_Win10
+## DirectXTK_Tests_Desktop_2017_Win10, DirectXTK_Tests_Desktop_2019_Win10
 
 This covers the GamePad component which uses the Windows 10 ``Windows.Gaming.Input`` WinRT API, as well as _DirectXTK for Audio_ using XAudio 2.9 for Windows desktop (aka Windows classic).
 
