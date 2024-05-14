@@ -2,11 +2,27 @@ This is a repository for the test suite for _DirectX Tool Kit for DirectX 11_ on
 
 # Setup
 
-* `cd mypath`
-* `git clone https://github.com/Microsoft/DirectXTK.git`
-* `cd DirectXTK`
-* `git clone https://github.com/walbourn/directxtktest.git Tests`
-* `git clone https://github.com/Microsoft/DirectXTK.wiki.git wiki`
+* Install git
+* Install and initialize git-LFS
+* Install CMake, Ninja, and MSVC or clang/LLVM for Windows
+
+```
+git clone https://github.com/Microsoft/DirectXTK.git
+cd DirectXTK
+git clone https://github.com/walbourn/directxtktest.git Tests
+git clone https://github.com/Microsoft/DirectXTK.wiki.git wiki
+```
+
+# Running tests
+
+CTest is supported
+
+```
+cd DirectXTex
+cmake --preset=x64-Debug
+cmake build out\build\x64-Debug
+ctest --preset=x64-Debug
+```
 
 # Coverage
 
