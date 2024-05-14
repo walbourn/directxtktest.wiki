@@ -18,7 +18,7 @@ git clone https://github.com/Microsoft/DirectXTK.wiki.git wiki
 CTest is supported
 
 ```
-cd DirectXTex
+cd DirectXTK
 cmake --preset=x64-Debug
 cmake build out\build\x64-Debug
 ctest --preset=x64-Debug
